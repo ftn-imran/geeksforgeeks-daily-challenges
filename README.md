@@ -30,3 +30,4 @@
 | 26 | Range Vowel Count Queries | Medium | JavaScript | Prefix Sum | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Medium/prefix-sum/range-vowel-count-queries-static) | 26-11-26 |
 | 27 | Count Edges in Graph | Easy | JavaScript | Graph | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Easy/graph/count-number-of-edges-in-an-undirected-graph) | 27-11-26 |
 | 28 | Path Exists Between Two Vertices | Easy | JavaScript | Graph | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Easy/graph/path-exists) | 28-11-26 |
+| 29 | Minimum Edges Between Two Vertices | Easy | JavaScript | Graph | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Easy/graph/minimum-number-of-edges-between-two-vertices) | 29-11-26 |
