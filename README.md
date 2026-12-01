@@ -32,3 +32,4 @@
 | 28 | Path Exists Between Two Vertices | Easy | JavaScript | Graph | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Easy/graph/path-exists) | 28-11-26 |
 | 29 | Minimum Edges Between Two Vertices | Easy | JavaScript | Graph | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Easy/graph/minimum-number-of-edges-between-two-vertices) | 29-11-26 |
 | 30 | Count Paths Between Two Vertices | Medium | JavaScript | Graph | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Medium/graph/possible-paths-between-2-vertices-1587115620) | 30-11-26 |
+| 31 | Undirected Graph Cycle | Medium | JavaScript | Graph | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Medium/graph/detect-cycle-in-an-undirected-graph) | 01-12-26 |
