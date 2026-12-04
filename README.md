@@ -35,3 +35,4 @@
 | 31 | Undirected Graph Cycle | Medium | JavaScript | Graph | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Medium/graph/detect-cycle-in-an-undirected-graph) | 01-12-26 |
 | 32 | Bipartite Graph | Medium | JavaScript | Graph | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Medium/graph/bipartite-graph) | 02-12-26 |
 | 33 | M-Coloring Problem | Medium | JavaScript | Backtracking | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Medium/backtracking/m-coloring-problem-1587115620) | 03-12-26 |
+| 34 | Directed Graph Cycle | Medium | JavaScript | Graph | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Medium/graph/detect-cycle-in-a-directed-graph) | 04-12-26 |
