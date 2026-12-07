@@ -38,3 +38,4 @@
 | 34 | Directed Graph Cycle | Medium | JavaScript | Graph | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Medium/graph/detect-cycle-in-a-directed-graph) | 04-12-26 |
 | 35 | Count Strongly Connected Components | Medium | JavaScript | Graph | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Medium/graph/strongly-connected-components-kosarajus-algo) | 05-12-26 |
 | 36 | Ancestor Nodes in DAG | Medium | JavaScript | Graph | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Medium/graph/ancestor-nodes-in-dag) | 06-12-26 |
+| 37 | Shortest Path with at most k Nodes | Medium | JavaScript | Graph | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Medium/graph/shortest-path-with-at-most-k-nodes) | 07-12-26 |
