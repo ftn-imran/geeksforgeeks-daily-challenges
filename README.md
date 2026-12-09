@@ -40,3 +40,4 @@
 | 36 | Ancestor Nodes in DAG | Medium | JavaScript | Graph | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Medium/graph/ancestor-nodes-in-dag) | 06-12-26 |
 | 37 | Shortest Path with at most k Nodes | Medium | JavaScript | Graph | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Medium/graph/shortest-path-with-at-most-k-nodes) | 07-12-26 |
 | 38 | Minimum Spanning Tree | Medium | JavaScript | Graph | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Medium/graph/minimum-spanning-tree) | 08-12-26 |
+| 39 | Minimum Weight Cycle | Hard | JavaScript | Graph | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Hard/graph/minimum-weight-cycle) | 09-12-26 |
