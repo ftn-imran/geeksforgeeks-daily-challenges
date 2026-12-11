@@ -42,3 +42,4 @@
 | 38 | Minimum Spanning Tree | Medium | JavaScript | Graph | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Medium/graph/minimum-spanning-tree) | 08-12-26 |
 | 39 | Minimum Weight Cycle | Hard | JavaScript | Graph | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Hard/graph/minimum-weight-cycle) | 09-12-26 |
 | 40 | Shortest Cycle | Hard | JavaScript | Graph | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Hard/graph/shortest-cycle) | 10-12-26 |
+| 41 | Graph Diameter | Medium | JavaScript | Graph | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Medium/graph/diameter-of-a-graph) | 11-12-26 |
