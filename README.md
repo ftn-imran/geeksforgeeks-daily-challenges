@@ -44,3 +44,4 @@
 | 40 | Shortest Cycle | Hard | JavaScript | Graph | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Hard/graph/shortest-cycle) | 10-12-26 |
 | 41 | Graph Diameter | Medium | JavaScript | Graph | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Medium/graph/diameter-of-a-graph) | 11-12-26 |
 | 42 | Minimum Height Roots | Medium | JavaScript | Graph | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Medium/graph/minimum-height-roots) | 12-12-26 |
+| 43 | Longest Cycle in Special Graph | Hard | JavaScript | Graph | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Hard/graph/length-of-longest-cycle-in-a-graph) | 13-12-26 |
