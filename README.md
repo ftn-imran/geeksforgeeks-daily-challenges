@@ -47,3 +47,4 @@
 | 43 | Longest Cycle in Special Graph | Hard | JavaScript | Graph | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Hard/graph/length-of-longest-cycle-in-a-graph) | 13-12-26 |
 | 44 | Reachable Rooms | Hard | JavaScript | Graph | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Hard/graph/kill-captain-america0228) | 14-12-26 |
 | 45 | Level of Node | Medium | JavaScript | Graph | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Medium/graph/level-of-nodes-1587115620) | 15-12-26 |
+| 46 | Euler Circuit and Path | Medium | JavaScript | Graph | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Medium/graph/euler-circuit-and-path) | 16-12-26 |
