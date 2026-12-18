@@ -49,3 +49,4 @@
 | 45 | Level of Node | Medium | JavaScript | Graph | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Medium/graph/level-of-nodes-1587115620) | 15-12-26 |
 | 46 | Euler Circuit and Path | Medium | JavaScript | Graph | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Medium/graph/euler-circuit-and-path) | 16-12-26 |
 | 47 | Graph is Tree or Not | Medium | JavaScript | Graph | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Medium/graph/is-it-a-tree) | 17-12-26 |
+| 48 | Shortest Path from Source to Desti... | Medium | JavaScript | Graph | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Medium/graph/shortest-path-in-weighted-undirected-graph) | 18-12-26 |
