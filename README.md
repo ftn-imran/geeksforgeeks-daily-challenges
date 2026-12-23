@@ -54,3 +54,4 @@
 | 50 | Longest Common Substring | Medium | JavaScript | DP | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Medium/dp/longest-common-substring1452) | 20-12-26 |
 | 51 | Original Array from Prefix Sums | Easy | JavaScript | Prefix Sum | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Easy/prefix-sum/original-array-from-prefix-sums) | 21-12-26 |
 | 52 | Total Point Counts from Intervals | Easy | JavaScript | Prefix Sum | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Easy/prefix-sum/total-point-counts-from-intervals) | 22-12-26 |
+| 53 | Largest Permutation with Corner In... | Easy | JavaScript | Greedy | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Easy/greedy/lexicographically-largest-permutation) | 23-12-26 |
