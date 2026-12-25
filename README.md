@@ -56,3 +56,4 @@
 | 52 | Total Point Counts from Intervals | Easy | JavaScript | Prefix Sum | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Easy/prefix-sum/total-point-counts-from-intervals) | 22-12-26 |
 | 53 | Largest Permutation with Corner In... | Easy | JavaScript | Greedy | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Easy/greedy/lexicographically-largest-permutation) | 23-12-26 |
 | 54 | Longest Equal Subarray with K Incr... | Medium | JavaScript | Queue | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Medium/queue/longest-equal-subarray-with-at-most-k-increments) | 24-12-26 |
+| 55 | Nth Term of Product Sequence | Medium | JavaScript | DP | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Medium/dp/nth-term-in-product-of-previous-k-terms-series) | 25-12-26 |
