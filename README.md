@@ -58,3 +58,4 @@
 | 54 | Longest Equal Subarray with K Incr... | Medium | JavaScript | Queue | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Medium/queue/longest-equal-subarray-with-at-most-k-increments) | 24-12-26 |
 | 55 | Nth Term of Product Sequence | Medium | JavaScript | DP | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Medium/dp/nth-term-in-product-of-previous-k-terms-series) | 25-12-26 |
 | 56 | Minimum Deques to Sort Array | Medium | JavaScript | Greedy | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Medium/greedy/minimum-deques-to-sort-an-array) | 26-12-26 |
+| 57 | Lexicographically Largest Bitonic ... | Easy | JavaScript | Greedy | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Easy/greedy/lexicographically-largest-bitonic-sequence-104046) | 27-12-26 |
