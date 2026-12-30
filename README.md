@@ -61,3 +61,4 @@
 | 57 | Lexicographically Largest Bitonic ... | Easy | JavaScript | Greedy | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Easy/greedy/lexicographically-largest-bitonic-sequence-104046) | 27-12-26 |
 | 58 | Sum of Subarray Ranges | Medium | JavaScript | Stack | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Medium/stack/sum-of-subarray-ranges-102202) | 28-12-26 |
 | 59 | Minimum Subsets with Distinct | Easy | JavaScript | General | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Easy/general/minimum-subsets-with-distinct-elements) | 29-12-26 |
+| 60 | Bridge and Torch | Medium | JavaScript | DP | [Link](https://github.com/ftn-imran/geeksforgeeks-daily-challenges/tree/main/Medium/dp/bridge-and-torch-problem) | 30-12-26 |
